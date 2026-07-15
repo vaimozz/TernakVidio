@@ -1,0 +1,19 @@
+{
+  "name": "Retro 80s",
+  "visualizerType": "Bars",
+  "colorScheme": {
+    "type": "Gradient",
+    "primaryColor": "#FF006E",
+    "secondaryColor": "#FFBE0B"
+  },
+  "barCount": 32,
+  "barSpacing": 6,
+  "barThickness": 8,
+  "roundedCorners": false,
+  "showReflection": true,
+  "showCenterCircle": false,
+  "sensitivity": 1.5,
+  "smoothing": 0.3,
+  "backgroundType": "Solid",
+  "backgroundColor": "#0A0A0A"
+}
